@@ -1,0 +1,36 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Jun 24 14:30:12 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+encMessage warning 0
+encMessage debug 0
+is_common_ui_mode
+restoreDesign /home/vlsi21/day_20/memory/pd/memory_final.enc.dat memory
+setDrawView fplan
+encMessage warning 1
+encMessage debug 0
+setDrawView place
+zoomBox -9.67300 3.95200 144.41900 79.21950
+zoomBox 59.41450 38.12800 117.53100 66.51550
+zoomBox 85.17900 50.64000 107.09800 61.34650
+zoomBox 95.09150 54.54950 103.35850 58.58750
+zoomBox 75.13550 46.50150 110.83500 63.93900
+zoomBox 20.09150 24.30350 131.45500 78.70000
+zoomBox -111.95450 -30.33700 183.32450 113.89450

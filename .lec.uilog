@@ -1,0 +1,2680 @@
+#Version: 22.20-s200 (27-Feb-2023) (64 bit executable)
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig .v_menu 1600 34 0 0 
+ guiWinConfig .cdnBranding 1600 4 0 34 
+ guiWinConfig .icon 1600 34 0 38 
+ guiWinConfig .b 1600 31 0 798 
+ guiWinConfig .a 1600 726 0 72 
+ guiWinConfig .v_menu.logo 97 34 1503 0 
+_tixRecordFlags <Configure> % 7316 00000000 ?? ?? ?? ?? 23 ?? ?? 0 ?? ?? ?? 221 1377 5 ?? 0 0 ?? ?? ?? ?? 22 .icon.mode ?? ??; 
+	tixWidgetDoWhenIdle tixComboBox:align .icon.mode
+    ; _tixDeleteFlags;
+ guiWinConfig .icon.mode 221 23 1377 5 
+ guiWinConfig .b.met 202 23 1394 4 
+ guiWinConfig .b.frame 1382 23 4 4 
+ guiWinConfig .a.pane 1600 726 0 0 
+ guiWinConfig .a.pane.sep2 1600 2 0 743 
+ guiWinConfig .a.pane.sep1 1600 2 0 464 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 261 0 465 
+ guiWinConfig .a.pane.f3 1600 21 0 726 
+ guiWinConfig .a.pane.f1.middle 1600 465 0 0 
+ guiWinConfig .a.pane.f2.mesg 1600 261 0 0 
+ guiWinConfig .a.pane.f3.command 1598 19 1 1 
+ guiWinConfig .a.pane.sep2 1600 2 0 725 
+ guiWinConfig .a.pane.btn2 9 9 1587 722 
+ guiWinConfig .a.pane.btn1 9 9 1587 461 
+ guiWinConfig .a.pane.f1.middle.nb 1598 463 1 1 
+ guiWinConfig .a.pane.f2.mesg.text 1600 261 0 0 
+ guiWinConfig .a.pane.f3.command.text 1598 19 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f2.mesg.text.text 1587 261 0 0 
+ guiWinConfig .a.pane.f2.mesg.text.vsb 13 261 1587 0 
+ guiWinConfig .a.pane.f3.command.text.text 1585 19 0 0 
+ guiWinConfig .a.pane.f3.command.text.vsb 13 19 1585 0 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden 791 408 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised 791 408 791 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm1 791 29 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm 787 375 2 31 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm1 791 29 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm 787 375 2 31 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm1.label 55 21 368 4 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree 785 373 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm1.label 60 21 365 4 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree 785 373 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1 785 373 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1 785 373 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist 783 371 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1.hlist 783 371 1 1 
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 0 23 
+#Gui Step(0)===>(Text).a.pane.f2.mesg.text.text <Button-1> 8.0
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 0:  (Text) <Button-1>\
+ 8.0} .a.pane.f2.mesg.text.text } 
+set x [guiGetTextX .a.pane.f2.mesg.text.text 8 0];set y [guiGetTextY .a.pane.f2.mesg.text.text 8 0] 
+   .a.pane.f2.mesg.text.text configure -state normal
+  tkTextButton1 .a.pane.f2.mesg.text.text $x $y
+#Gui Step(1)===>(Text).a.pane.f2.mesg.text.text <Button-1> 8.0
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 1:  (Text) <Button-1>\
+ 8.0} .a.pane.f2.mesg.text.text } 
+set x [guiGetTextX .a.pane.f2.mesg.text.text 8 0];set y [guiGetTextY .a.pane.f2.mesg.text.text 8 0] 
+     tk::TextButton1 .a.pane.f2.mesg.text.text $x $y
+    .a.pane.f2.mesg.text.text tag remove sel 0.0 end
+   tkCancelRepeat
+  set pos [.a.pane.f2.mesg.text.text index insert]
+  #set pos {end - 1 chars}
+  .a.pane.f2.mesg.text.text mark set insert $pos
+  .a.pane.f2.mesg.text.text see insert
+  .a.pane.f2.mesg.text.text configure -state disabled
+     tk::CancelRepeat
+#Gui Step(4)===>(Text).a.pane.f2.mesg.text.text <Button-1> 8.0
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 4:  (Text) <Button-1>\
+ 8.0} .a.pane.f2.mesg.text.text } 
+set x [guiGetTextX .a.pane.f2.mesg.text.text 8 0];set y [guiGetTextY .a.pane.f2.mesg.text.text 8 0] 
+   .a.pane.f2.mesg.text.text configure -state normal
+  tkTextButton1 .a.pane.f2.mesg.text.text $x $y
+#Gui Step(5)===>(Text).a.pane.f2.mesg.text.text <Button-1> 8.0
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 5:  (Text) <Button-1>\
+ 8.0} .a.pane.f2.mesg.text.text } 
+set x [guiGetTextX .a.pane.f2.mesg.text.text 8 0];set y [guiGetTextY .a.pane.f2.mesg.text.text 8 0] 
+     tk::TextButton1 .a.pane.f2.mesg.text.text $x $y
+    .a.pane.f2.mesg.text.text tag remove sel 0.0 end
+     set tk::Priv(x) 942
+    set tk::Priv(y) 256
+    tk::TextSelectTo .a.pane.f2.mesg.text.text 942 256
+     set tk::Priv(x) 942
+    set tk::Priv(y) 258
+    tk::TextSelectTo .a.pane.f2.mesg.text.text 942 258
+     set tk::Priv(x) 941
+    set tk::Priv(y) 260
+    tk::TextAutoScan .a.pane.f2.mesg.text.text
+     set tk::Priv(x) 941
+    set tk::Priv(y) 260
+    tk::TextSelectTo .a.pane.f2.mesg.text.text 941 260
+     set tk::Priv(x) 941
+    set tk::Priv(y) 261
+    tk::TextSelectTo .a.pane.f2.mesg.text.text 941 261
+   tkCancelRepeat
+  set pos [.a.pane.f2.mesg.text.text index insert]
+  #set pos {end - 1 chars}
+  .a.pane.f2.mesg.text.text mark set insert $pos
+  .a.pane.f2.mesg.text.text see insert
+  .a.pane.f2.mesg.text.text configure -state disabled
+     tk::CancelRepeat
+#Gui Step(8)===>(Text).a.pane.f2.mesg.text.text <Button-1> 8.0
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 8:  (Text) <Button-1>\
+ 8.0} .a.pane.f2.mesg.text.text } 
+set x [guiGetTextX .a.pane.f2.mesg.text.text 8 0];set y [guiGetTextY .a.pane.f2.mesg.text.text 8 0] 
+   .a.pane.f2.mesg.text.text configure -state normal
+  tkTextButton1 .a.pane.f2.mesg.text.text $x $y
+#Gui Step(9)===>(Text).a.pane.f2.mesg.text.text <Button-1> 8.0
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 9:  (Text) <Button-1>\
+ 8.0} .a.pane.f2.mesg.text.text } 
+set x [guiGetTextX .a.pane.f2.mesg.text.text 8 0];set y [guiGetTextY .a.pane.f2.mesg.text.text 8 0] 
+     tk::TextButton1 .a.pane.f2.mesg.text.text $x $y
+    .a.pane.f2.mesg.text.text tag remove sel 0.0 end
+   tkCancelRepeat
+  set pos [.a.pane.f2.mesg.text.text index insert]
+  #set pos {end - 1 chars}
+  .a.pane.f2.mesg.text.text mark set insert $pos
+  .a.pane.f2.mesg.text.text see insert
+  .a.pane.f2.mesg.text.text configure -state disabled
+     tk::CancelRepeat
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1.hlist
+         if { [ .v_menu.logo cget -state ] == "normal" } {
+            .v_menu.logo configure -relief groove
+        }
+    
+     tk::ButtonEnter .v_menu.logo
+ .v_menu.logo configure -relief flat 
+     tk::ButtonLeave .v_menu.logo
+ guiWinConfig . 1108 868 256 31 
+ guiWinConfig .v_menu 1108 34 0 0 
+ guiWinConfig .cdnBranding 1108 4 0 34 
+ guiWinConfig .icon 1108 34 0 38 
+ guiWinConfig .b 1108 31 0 837 
+ guiWinConfig .a 1108 765 0 72 
+ guiWinConfig .v_menu.logo 97 34 1011 0 
+_tixRecordFlags <Configure> % 9289 00000000 ?? ?? ?? ?? 23 ?? ?? 0 ?? ?? ?? 221 885 5 ?? 0 0 ?? ?? ?? ?? 22 .icon.mode ?? ??; 
+	tixWidgetDoWhenIdle tixComboBox:align .icon.mode
+    ; _tixDeleteFlags;
+ guiWinConfig .icon.mode 221 23 885 5 
+ guiWinConfig .b.met 202 23 902 4 
+ guiWinConfig .b.frame 890 23 4 4 
+ guiWinConfig .a.pane 1108 765 0 0 
+ guiWinConfig .a.pane.sep2 1108 2 0 725 
+ guiWinConfig .a.pane.sep1 1108 2 0 464 
+ guiWinConfig .a.pane.f1 1108 465 0 0 
+ guiWinConfig .a.pane.f2 1108 261 0 465 
+ guiWinConfig .a.pane.f3 1108 39 0 726 
+ guiWinConfig .a.pane.f1.middle 1108 465 0 0 
+ guiWinConfig .a.pane.f2.mesg 1108 261 0 0 
+ guiWinConfig .a.pane.f3.command 1106 37 1 1 
+ guiWinConfig .a.pane.btn2 9 9 1095 722 
+ guiWinConfig .a.pane.btn1 9 9 1095 461 
+ guiWinConfig .a.pane.f1.middle.nb 1106 463 1 1 
+ guiWinConfig .a.pane.f2.mesg.text 1108 261 0 0 
+ guiWinConfig .a.pane.f3.command.text 1106 37 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1106 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1090 408 8 47 
+ guiWinConfig .a.pane.f2.mesg.text.text 1095 261 0 0 
+ guiWinConfig .a.pane.f2.mesg.text.vsb 13 261 1095 0 
+ guiWinConfig .a.pane.f3.command.text.text 1093 37 0 0 
+ guiWinConfig .a.pane.f3.command.text.vsb 13 37 1093 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden 545 408 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised 545 408 545 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm1 545 29 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm 541 375 2 31 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm1 545 29 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm 541 375 2 31 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm1.label 55 21 245 4 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree 539 373 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm1.label 60 21 242 4 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree 539 373 1 1 
+ guiWinConfig . 1108 868 256 31 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1 539 373 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1 539 373 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist 537 371 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1.hlist 537 371 1 1 
+         if { [ .v_menu.logo cget -state ] == "normal" } {
+            .v_menu.logo configure -relief groove
+        }
+    
+     tk::ButtonEnter .v_menu.logo
+ .v_menu.logo configure -relief flat 
+     tk::ButtonLeave .v_menu.logo
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+tixPanedWindow:BtnDown .a.pane 2
+ guiWinConfig .a.pane.sep2 1108 1 0 725 
+ guiWinConfig .a.pane.sep1 1108 1 0 464 
+tixPanedWindow:BtnMove .a.pane 2 823
+tixPanedWindow:BtnMove .a.pane 2 822
+tixPanedWindow:BtnMove .a.pane 2 820
+tixPanedWindow:BtnMove .a.pane 2 814
+tixPanedWindow:BtnMove .a.pane 2 810
+tixPanedWindow:BtnMove .a.pane 2 807
+tixPanedWindow:BtnMove .a.pane 2 805
+tixPanedWindow:BtnMove .a.pane 2 804
+tixPanedWindow:BtnMove .a.pane 2 803
+tixPanedWindow:BtnMove .a.pane 2 801
+tixPanedWindow:BtnMove .a.pane 2 800
+tixPanedWindow:BtnMove .a.pane 2 797
+tixPanedWindow:BtnMove .a.pane 2 792
+tixPanedWindow:BtnMove .a.pane 2 791
+tixPanedWindow:BtnMove .a.pane 2 790
+tixPanedWindow:BtnMove .a.pane 2 787
+tixPanedWindow:BtnMove .a.pane 2 785
+tixPanedWindow:BtnMove .a.pane 2 784
+tixPanedWindow:BtnMove .a.pane 2 782
+tixPanedWindow:BtnMove .a.pane 2 781
+tixPanedWindow:BtnMove .a.pane 2 779
+tixPanedWindow:BtnMove .a.pane 2 778
+tixPanedWindow:BtnMove .a.pane 2 777
+tixPanedWindow:BtnMove .a.pane 2 775
+tixPanedWindow:BtnMove .a.pane 2 774
+tixPanedWindow:BtnMove .a.pane 2 773
+tixPanedWindow:BtnUp .a.pane 2
+ guiWinConfig .a.pane.f1 1108 465 0 0 
+ guiWinConfig .a.pane.f2 1108 205 0 465 
+ guiWinConfig .a.pane.f3 1108 95 0 670 
+ guiWinConfig .a.pane.f2.mesg 1108 205 0 0 
+ guiWinConfig .a.pane.f3.command 1106 93 1 1 
+ guiWinConfig .a.pane.sep2 1108 2 0 725 
+ guiWinConfig .a.pane.sep1 1108 2 0 464 
+ guiWinConfig .a.pane.f1 1108 465 0 0 
+ guiWinConfig .a.pane.f2 1108 205 0 465 
+ guiWinConfig .a.pane.f3 1108 95 0 670 
+ guiWinConfig .a.pane.f2.mesg.text 1108 205 0 0 
+ guiWinConfig .a.pane.f3.command.text 1106 93 0 0 
+ guiWinConfig .a.pane.sep2 1108 2 0 669 
+ guiWinConfig .a.pane.btn2 9 9 1095 666 
+ guiWinConfig .a.pane.f2.mesg.text.text 1095 205 0 0 
+ guiWinConfig .a.pane.f2.mesg.text.vsb 13 205 1095 0 
+ guiWinConfig .a.pane.f3.command.text.text 1093 93 0 0 
+ guiWinConfig .a.pane.f3.command.text.vsb 13 93 1093 0 
+tixPanedWindow:BtnDown .a.pane 2
+ guiWinConfig .a.pane.sep2 1108 1 0 669 
+ guiWinConfig .a.pane.sep1 1108 1 0 464 
+tixPanedWindow:BtnMove .a.pane 2 766
+tixPanedWindow:BtnMove .a.pane 2 762
+tixPanedWindow:BtnMove .a.pane 2 755
+tixPanedWindow:BtnMove .a.pane 2 752
+tixPanedWindow:BtnMove .a.pane 2 750
+tixPanedWindow:BtnMove .a.pane 2 748
+tixPanedWindow:BtnMove .a.pane 2 746
+tixPanedWindow:BtnMove .a.pane 2 745
+tixPanedWindow:BtnMove .a.pane 2 744
+tixPanedWindow:BtnMove .a.pane 2 743
+tixPanedWindow:BtnUp .a.pane 2
+ guiWinConfig .a.pane.f1 1108 465 0 0 
+ guiWinConfig .a.pane.f2 1108 176 0 465 
+ guiWinConfig .a.pane.f3 1108 124 0 641 
+ guiWinConfig .a.pane.f2.mesg 1108 176 0 0 
+ guiWinConfig .a.pane.f3.command 1106 122 1 1 
+ guiWinConfig .a.pane.sep2 1108 2 0 669 
+ guiWinConfig .a.pane.sep1 1108 2 0 464 
+ guiWinConfig .a.pane.f1 1108 465 0 0 
+ guiWinConfig .a.pane.f2 1108 175 0 465 
+ guiWinConfig .a.pane.f3 1108 125 0 640 
+ guiWinConfig .a.pane.f2.mesg.text 1108 176 0 0 
+ guiWinConfig .a.pane.f3.command.text 1106 122 0 0 
+ guiWinConfig .a.pane.f2.mesg 1108 175 0 0 
+ guiWinConfig .a.pane.f3.command 1106 123 1 1 
+ guiWinConfig .a.pane.sep2 1108 2 0 639 
+ guiWinConfig .a.pane.btn2 9 9 1095 636 
+ guiWinConfig .a.pane.f2.mesg.text.text 1095 176 0 0 
+ guiWinConfig .a.pane.f2.mesg.text.vsb 13 176 1095 0 
+ guiWinConfig .a.pane.f3.command.text.text 1093 122 0 0 
+ guiWinConfig .a.pane.f3.command.text.vsb 13 122 1093 0 
+ guiWinConfig .a.pane.f2.mesg.text 1108 175 0 0 
+ guiWinConfig .a.pane.f3.command.text 1106 123 0 0 
+ guiWinConfig .a.pane.f2.mesg.text.text 1095 175 0 0 
+ guiWinConfig .a.pane.f2.mesg.text.vsb 13 175 1095 0 
+ guiWinConfig .a.pane.f3.command.text.text 1093 123 0 0 
+ guiWinConfig .a.pane.f3.command.text.vsb 13 123 1093 0 
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig .v_menu 1600 34 0 0 
+ guiWinConfig .cdnBranding 1600 4 0 34 
+ guiWinConfig .icon 1600 34 0 38 
+ guiWinConfig .b 1600 31 0 798 
+ guiWinConfig .a 1600 726 0 72 
+ guiWinConfig .v_menu.logo 97 34 1503 0 
+_tixRecordFlags <Configure> % 11762 00000000 ?? ?? ?? ?? 23 ?? ?? 0 ?? ?? ?? 221 1377 5 ?? 0 0 ?? ?? ?? ?? 22 .icon.mode ?? ??; 
+	tixWidgetDoWhenIdle tixComboBox:align .icon.mode
+    ; _tixDeleteFlags;
+ guiWinConfig .icon.mode 221 23 1377 5 
+ guiWinConfig .b.met 202 23 1394 4 
+ guiWinConfig .b.frame 1382 23 4 4 
+ guiWinConfig .a.pane 1600 726 0 0 
+ guiWinConfig .a.pane.sep2 1600 2 0 639 
+ guiWinConfig .a.pane.sep1 1600 2 0 464 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 175 0 465 
+ guiWinConfig .a.pane.f3 1600 86 0 640 
+ guiWinConfig .a.pane.f1.middle 1600 465 0 0 
+ guiWinConfig .a.pane.f2.mesg 1600 175 0 0 
+ guiWinConfig .a.pane.f3.command 1598 84 1 1 
+ guiWinConfig .a.pane.btn2 9 9 1587 636 
+ guiWinConfig .a.pane.btn1 9 9 1587 461 
+ guiWinConfig .a.pane.f1.middle.nb 1598 463 1 1 
+ guiWinConfig .a.pane.f2.mesg.text 1600 175 0 0 
+ guiWinConfig .a.pane.f3.command.text 1598 84 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f2.mesg.text.text 1587 175 0 0 
+ guiWinConfig .a.pane.f2.mesg.text.vsb 13 175 1587 0 
+ guiWinConfig .a.pane.f3.command.text.text 1585 84 0 0 
+ guiWinConfig .a.pane.f3.command.text.vsb 13 84 1585 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden 791 408 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised 791 408 791 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm1 791 29 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm 787 375 2 31 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm1 791 29 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm 787 375 2 31 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm1.label 55 21 368 4 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree 785 373 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm1.label 60 21 365 4 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree 785 373 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1 785 373 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1 785 373 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist 783 371 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1.hlist 783 371 1 1 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 0 23 
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1.hlist
+#Gui Step(16)===>(Text).a.pane.f3.command.text.text <Button-1> 1.1
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 16:  (Text) <Button-1>\
+ 1.1} .a.pane.f3.command.text.text } 
+set x [guiGetTextX .a.pane.f3.command.text.text 1 1];set y [guiGetTextY .a.pane.f3.command.text.text 1 1] 
+   tkTextButton1 .a.pane.f3.command.text.text $x $y
+  .a.pane.f3.command.text.text tag remove sel 0.0 end
+#Gui Step(17)===>(Text).a.pane.f3.command.text.text <Button-1> 1.1
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 17:  (Text) <Button-1>\
+ 1.1} .a.pane.f3.command.text.text } 
+set x [guiGetTextX .a.pane.f3.command.text.text 1 1];set y [guiGetTextY .a.pane.f3.command.text.text 1 1] 
+     tk::TextButton1 .a.pane.f3.command.text.text $x $y
+    .a.pane.f3.command.text.text tag remove sel 0.0 end
+ guiMainWinButtonRelease-1 .a.pane.f3.command.text.text
+     tk::CancelRepeat
+ guiTextKeyPress .a.pane.f3.command.text.text r
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiTextKeyPress .a.pane.f3.command.text.text a
+ guiTextKeyPress .a.pane.f3.command.text.text d
+ guiTextKeyPress .a.pane.f3.command.text.text \ 
+ guiTextKeyPress .a.pane.f3.command.text.text l
+ guiTextKeyPress .a.pane.f3.command.text.text i
+ guiTextKeyPress .a.pane.f3.command.text.text b
+ guiTextKeyPress .a.pane.f3.command.text.text r
+ guiTextKeyPress .a.pane.f3.command.text.text a
+ guiTextKeyPress .a.pane.f3.command.text.text r
+ guiTextKeyPress .a.pane.f3.command.text.text y
+ guiTextKeyPress .a.pane.f3.command.text.text \ 
+ guiTextKeyPress .a.pane.f3.command.text.text -
+ guiTextKeyPress .a.pane.f3.command.text.text l
+ guiTextKeyPress .a.pane.f3.command.text.text i
+ guiTextKeyPress .a.pane.f3.command.text.text b
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiTextKeyPress .a.pane.f3.command.text.text r
+ guiTextKeyPress .a.pane.f3.command.text.text t
+ guiTextKeyPress .a.pane.f3.command.text.text y
+ guiTextKeyPress .a.pane.f3.command.text.text \ 
+ guiTextKeyPress .a.pane.f3.command.text.text /
+ guiTextKeyPress .a.pane.f3.command.text.text h
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiTextKeyPress .a.pane.f3.command.text.text i
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 0 23 
+ guiTextKeyPress .a.pane.f3.command.text.text {}
+ guiTextKeyPress .a.pane.f3.command.text.text F
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiTextKeyPress .a.pane.f3.command.text.text d
+ guiTextKeyPress .a.pane.f3.command.text.text i
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiTextKeyPress .a.pane.f3.command.text.text /
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiTextKeyPress .a.pane.f3.command.text.text 9
+ guiTextKeyPress .a.pane.f3.command.text.text 0
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiTextKeyPress .a.pane.f3.command.text.text l
+ guiTextKeyPress .a.pane.f3.command.text.text i
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiTextKeyPress .a.pane.f3.command.text.text s
+ guiTextKeyPress .a.pane.f3.command.text.text l
+ guiTextKeyPress .a.pane.f3.command.text.text o
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiMainWinKeyReturn .a.pane.f3.command.text.text 
+ guiWinConfig .b.frame.lab 168 21 1 1 
+ guiWinConfig .b.frame.lab 216 21 1 1 
+ guiWinConfig .a.pane.f3.command.text.text.promt2 60 19 1 20 
+ guiTextKeyPress .a.pane.f3.command.text.text r
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiTextKeyPress .a.pane.f3.command.text.text a
+ guiTextKeyPress .a.pane.f3.command.text.text d
+ guiTextKeyPress .a.pane.f3.command.text.text \ 
+ guiTextKeyPress .a.pane.f3.command.text.text d
+ guiTextKeyPress .a.pane.f3.command.text.text w
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiTextKeyPress .a.pane.f3.command.text.text s
+ guiTextKeyPress .a.pane.f3.command.text.text i
+ guiTextKeyPress .a.pane.f3.command.text.text g
+ guiTextKeyPress .a.pane.f3.command.text.text n
+ guiTextKeyPress .a.pane.f3.command.text.text \ 
+ guiTextKeyPress .a.pane.f3.command.text.text 0
+ guiTextKeyPress .a.pane.f3.command.text.text -
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiTextKeyPress .a.pane.f3.command.text.text -
+ guiTextKeyPress .a.pane.f3.command.text.text \ 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiTextKeyPress .a.pane.f3.command.text.text v
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiTextKeyPress .a.pane.f3.command.text.text r
+ guiTextKeyPress .a.pane.f3.command.text.text i
+ guiTextKeyPress .a.pane.f3.command.text.text l
+ guiTextKeyPress .a.pane.f3.command.text.text o
+ guiTextKeyPress .a.pane.f3.command.text.text g
+ guiTextKeyPress .a.pane.f3.command.text.text \ 
+ guiTextKeyPress .a.pane.f3.command.text.text m
+ guiTextKeyPress .a.pane.f3.command.text.text e
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiTextKeyPress .a.pane.f3.command.text.text .
+ guiTextKeyPress .a.pane.f3.command.text.text v
+ guiTextKeyPress .a.pane.f3.command.text.text \ 
+ guiTextKeyPress .a.pane.f3.command.text.text -
+ guiTextKeyPress .a.pane.f3.command.text.text g
+ guiTextKeyPress .a.pane.f3.command.text.text o
+ guiTextKeyPress .a.pane.f3.command.text.text l
+ guiTextKeyPress .a.pane.f3.command.text.text d
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiTextKeyPress .a.pane.f3.command.text.text n
+ guiMainWinKeyReturn .a.pane.f3.command.text.text 
+ guiWinConfig .a.pane.f3.command.text.text.promt3 60 19 1 39 
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+ guiWinConfig . 1600 829 0 0 
+ guiTextKeyPress .a.pane.f3.command.text.text {}
+ guiWinConfig . 1600 829 0 0 
+ guiWinConfig . 1600 829 0 0 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig . 1600 829 0 0 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig . 1600 829 0 23 
+ guiWinConfig . 1600 829 8 31 
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+#Gui Step(20)===>(Text).a.pane.f3.command.text.text <Button-1> 2.38
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 20:  (Text) <Button-1>\
+ 2.38} .a.pane.f3.command.text.text } 
+set x [guiGetTextX .a.pane.f3.command.text.text 2 38];set y [guiGetTextY .a.pane.f3.command.text.text 2 38] 
+   tkTextButton1 .a.pane.f3.command.text.text $x $y
+  .a.pane.f3.command.text.text tag remove sel 0.0 end
+#Gui Step(21)===>(Text).a.pane.f3.command.text.text <Button-1> 2.38
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 21:  (Text) <Button-1>\
+ 2.38} .a.pane.f3.command.text.text } 
+set x [guiGetTextX .a.pane.f3.command.text.text 2 38];set y [guiGetTextY .a.pane.f3.command.text.text 2 38] 
+     tk::TextButton1 .a.pane.f3.command.text.text $x $y
+    .a.pane.f3.command.text.text tag remove sel 0.0 end
+ guiMainWinButtonRelease-1 .a.pane.f3.command.text.text
+     tk::CancelRepeat
+   global cmd_status
+   if {[.a.pane.f3.command.text.text tag nextrange sel 1.0 end] != ""} {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  }
+   callback Gui_cmd_history 0
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiMainWinKeyReturn .a.pane.f3.command.text.text 
+ guiWinConfig .b.frame.lab 168 21 1 1 
+ guiWinConfig .b.frame.lab 229 21 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 175 0 465 
+ guiWinConfig .a.pane.f3 1600 86 0 640 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.hsb 1 13 0 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 175 0 465 
+ guiWinConfig .a.pane.f3 1600 86 0 640 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 175 0 465 
+ guiWinConfig .a.pane.f3 1600 86 0 640 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.hsb 1 13 0 1 
+ guiWinConfig .a.pane.f3.command.text.text.promt4 60 19 1 58 
+   global cmd_status
+   if {[.a.pane.f3.command.text.text tag nextrange sel 1.0 end] != ""} {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  }
+   callback Gui_cmd_history 0
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiMainWinBackSpace .a.pane.f3.command.text.text 
+ guiTextKeyPress .a.pane.f3.command.text.text {}
+ guiTextKeyPress .a.pane.f3.command.text.text _
+ guiTextKeyPress .a.pane.f3.command.text.text p
+ guiTextKeyPress .a.pane.f3.command.text.text h
+   global suffix
+  set line [.a.pane.f3.command.text.text count -lines 0.0 end]
+  set cmd [.a.pane.f3.command.text.text get $line.0 $line.end]
+  set msg_ls [gui_main_cmd_match $cmd]
+  set msg_ls_cnt [llength $msg_ls]
+  if { $msg_ls_cnt == 0 } {
+      #CCMPR01202506, CCMPR01185591
+      #return
+      break
+  } elseif { $msg_ls_cnt > 1 } {
+      gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+      #CCMPR01202506, CCMPR01185591
+      #return
+      #CCMPR1716034 : sync-up tab completion for file name with batch mode (print out the suffix)
+      #variable $suffix is set in uti/utirl.c gui_main_cmd_match()
+      set suffix [string trim $suffix]
+      if {$suffix != ""} {
+         set pos [.a.pane.f3.command.text.text index insert]
+         set row [lindex [split $pos .] 0]
+         set ecol [lindex [split $pos .] 1]
+         .a.pane.f3.command.text.text insert $row.$ecol $suffix
+      }
+      break
+  }
+  
+  set ent [lindex $msg_ls 0]
+  if { [gui_str_end_with $ent "..."] } {
+      if { 0 } {
+          #Command completion type 1
+          #Need query again for complete command
+          set cmd2 [string range $ent 0 [expr [string length $ent] - 4]]
+          set msg2_ls [gui_main_cmd_match $cmd2]
+          set msg2_ls_cnt [llength $msg2_ls]
+          
+          if { $msg2_ls_cnt == 0 } {
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          } elseif { $msg2_ls_cnt > 1 } {
+              gui_cmd_file_completion_info .a.pane.f3.command.text.text $msg_ls
+              
+              #CCMPR01202506, CCMPR01185591
+              #return
+              break
+          }
+          
+          set ent [lindex $msg2_ls 0]
+      } else {
+          #Command completion type 2: only complete current part
+          set ent [string range $ent 0 [expr [string length $ent] - 4]]
+          append ent "*"
+      }
+  }
+  
+  #Process to command/file name completion
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  if { [gui_str_end_with $ent "*"] || [gui_str_end_with $ent "#"] } {
+      #Command completion
+      set cmd2 [string range $ent 0 [expr [string length $ent] - 2]]
+      set cmd_tail [string range $cmd2 [string length $cmd] end]
+      .a.pane.f3.command.text.text insert $row.$ecol $cmd_tail
+      
+      #Alex-ToDo-guiPuts "Alex-Command completion=$cmd2, $cmd_tail"
+  } else {
+      #File name completion
+      set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+      set name [lindex [split $item " "] end]
+      set name [lindex [split $name "/"] end]
+      set len [string length $name]
+      if {[string first $name $ent] != -1} {
+        set scol [expr $ecol - $len]
+        .a.pane.f3.command.text.text delete $row.$scol $row.$ecol
+        .a.pane.f3.command.text.text insert $row.$scol $ent
+      } else {
+        .a.pane.f3.command.text.text insert $row.$ecol $ent
+      }
+      #Alex-ToDo-guiPuts "Alex-File name completion=$ent"
+  }
+  
+  #Append " " at end of command window
+  set pos [.a.pane.f3.command.text.text index insert]
+  set row [lindex [split $pos .] 0]
+  set ecol [lindex [split $pos .] 1]
+  
+  set item [.a.pane.f3.command.text.text get $row.1 $row.$ecol]
+  set endingchar [string index $item [expr [string length $item] - 1]]
+  if {$endingchar != "/"} {
+    .a.pane.f3.command.text.text insert $row.$ecol " "
+  }
+  
+  #CCMPR01202506, CCMPR01185591
+  break
+ guiTextKeyPress .a.pane.f3.command.text.text -
+ guiTextKeyPress .a.pane.f3.command.text.text r
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiTextKeyPress .a.pane.f3.command.text.text v
+ guiTextKeyPress .a.pane.f3.command.text.text i
+ guiTextKeyPress .a.pane.f3.command.text.text s
+ guiTextKeyPress .a.pane.f3.command.text.text e
+ guiTextKeyPress .a.pane.f3.command.text.text d
+ guiMainWinKeyReturn .a.pane.f3.command.text.text 
+ guiWinConfig .b.frame.lab 172 21 1 1 
+ guiWinConfig .b.frame.lab 229 21 1 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 175 0 465 
+ guiWinConfig .a.pane.f3 1600 86 0 640 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 175 0 465 
+ guiWinConfig .a.pane.f3 1600 86 0 640 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.hsb 1 13 0 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.hsb 1 13 0 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe 1598 463 0 0 
+tixVStack:ClientGeomProc .a.pane.f1.middle.nb -configure .a.pane.f1.middle.nb.nbframe.hier
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.hier 1582 408 8 47 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 175 0 465 
+ guiWinConfig .a.pane.f3 1600 86 0 640 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1 1600 465 0 0 
+ guiWinConfig .a.pane.f2 1600 175 0 465 
+ guiWinConfig .a.pane.f3 1600 86 0 640 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_r.list.hsb 1 13 0 1 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.listbox 1 1 0 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.vsb 13 1 1 0 
+ guiWinConfig .a.pane.f1.middle.nb.nbframe.design.sw1.bkd_g.list.hsb 1 13 0 1 
+ guiWinConfig .a.pane.f3.command.text.text.promt1 60 19 1 -12 
+ guiWinConfig .a.pane.f3.command.text.text.promt5 60 19 1 64 
+ guiWinConfig .a.pane.f3.command.text.text.promt2 60 19 1 7 
+ guiWinConfig .a.pane.f3.command.text.text.promt3 60 19 1 26 
+ guiWinConfig .a.pane.f3.command.text.text.promt4 60 19 1 45 
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+     tk::MbEnter .v_menu.opt
+     tk::MbMotion .v_menu.opt up 387 43
+     tk::MbMotion .v_menu.opt up 385 54
+     tk::MbLeave .v_menu.opt
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+     tk::MbEnter .v_menu.opt
+     tk::MbMotion .v_menu.opt up 285 57
+     tk::MbLeave .v_menu.opt
+     tk::MbEnter .v_menu.ltx
+     tk::MbMotion .v_menu.ltx up 236 45
+     tk::MbLeave .v_menu.ltx
+         if { [ .icon.comp cget -state ] == "normal" } {
+            .icon.comp configure -relief groove
+        }
+    
+     tk::ButtonEnter .icon.comp
+ .icon.comp configure -relief flat 
+     tk::ButtonLeave .icon.comp
+         if { [ .icon.gate cget -state ] == "normal" } {
+            .icon.gate configure -relief groove
+        }
+    
+     tk::ButtonEnter .icon.gate
+ .icon.gate configure -relief flat 
+     tk::ButtonLeave .icon.gate
+     tk::MbEnter .v_menu.tool
+     tk::MbMotion .v_menu.tool up 175 40
+     tk::MbLeave .v_menu.tool
+     tk::MbEnter .v_menu.compare
+     tk::MbMotion .v_menu.compare up 132 34
+     tk::MbMotion .v_menu.compare up 131 35
+     tk::MbMotion .v_menu.compare up 130 35
+     tk::MbMotion .v_menu.compare up 128 37
+     tk::MbMotion .v_menu.compare up 127 38
+     tk::MbMotion .v_menu.compare up 125 40
+     tk::MbMotion .v_menu.compare up 124 40
+     tk::MbMotion .v_menu.compare up 123 40
+     tk::MbMotion .v_menu.compare up 123 41
+     tk::MbMotion .v_menu.compare up 122 41
+     tk::MbMotion .v_menu.compare up 122 42
+     if {$tk::Priv(inMenubutton) ne ""} {
+	tk::MbPost $tk::Priv(inMenubutton) 122 42
+    }
+ guiWinConfig . 1600 829 8 31 
+     tk::MbMotion .v_menu.compare down 122 42
+     tk::MbButtonUp .v_menu.compare
+     tk::MbMotion .v_menu.compare up 122 42
+     tk::MbMotion .v_menu.compare up 123 45
+     tk::MbMotion .v_menu.compare up 125 47
+     tk::MbMotion .v_menu.compare up 133 45
+     tk::MbMotion .v_menu.compare up 135 41
+     tk::MbMotion .v_menu.compare up 137 38
+     tk::MbMotion .v_menu.compare up 138 35
+     tk::MbMotion .v_menu.compare up 142 37
+     tk::MbLeave .v_menu.compare
+     tk::MbMotion .v_menu.compare up 146 40
+     tk::MbMotion .v_menu.compare up 148 42
+     tk::MbMotion .v_menu.compare up 149 43
+     tk::MbMotion .v_menu.compare up 153 45
+     tk::MbMotion .v_menu.compare up 156 48
+     tk::MbMotion .v_menu.compare up 158 48
+     tk::MbMotion .v_menu.compare up 160 50
+     tk::MbMotion .v_menu.compare up 163 56
+     tk::MbMotion .v_menu.compare up 164 59
+     tk::MbMotion .v_menu.compare up 164 61
+     set tk::Priv(window) .v_menu.compare.menu
+    if {[.v_menu.compare.menu cget -type] eq "tearoff"} {
+	if {"NotifyNormal" ne "NotifyUngrab"} {
+	    if {[tk windowingsystem] eq "x11"} {
+		tk_menuSetFocus .v_menu.compare.menu
+	    }
+	}
+    }
+    tk::MenuMotion .v_menu.compare.menu 109 0 0
+     tk::MbEnter .v_menu.compare
+     tk::MbMotion .v_menu.compare up 112 61
+     tk::MbMotion .v_menu.compare up 113 60
+     tk::MbMotion .v_menu.compare up 120 57
+     tk::MbMotion .v_menu.compare up 124 54
+     tk::MbMotion .v_menu.compare up 129 52
+     tk::MbMotion .v_menu.compare up 136 49
+     tk::MbMotion .v_menu.compare up 140 47
+     tk::MbLeave .v_menu.compare
+     tk::MbMotion .v_menu.compare up 154 43
+     tk::MbMotion .v_menu.compare up 162 42
+     tk::MbMotion .v_menu.compare up 185 42
+     tk::MbMotion .v_menu.compare up 197 46
+     tk::MbMotion .v_menu.compare up 207 48
+     tk::MbMotion .v_menu.compare up 214 51
+     tk::MbMotion .v_menu.compare up 217 53
+     tk::MbMotion .v_menu.compare up 220 54
+     tk::MbMotion .v_menu.compare up 223 56
+     tk::MbMotion .v_menu.compare up 226 59
+     set tk::Priv(window) .v_menu.compare.menu
+    if {[.v_menu.compare.menu cget -type] eq "tearoff"} {
+	if {"NotifyNormal" ne "NotifyUngrab"} {
+	    if {[tk windowingsystem] eq "x11"} {
+		tk_menuSetFocus .v_menu.compare.menu
+	    }
+	}
+    }
+    tk::MenuMotion .v_menu.compare.menu 178 3 0
+     tk::MbMotion .v_menu.compare up 245 75
+     tk::MbMotion .v_menu.compare up 265 90
+     tk::MbMotion .v_menu.compare up 324 128
+     tk::MbMotion .v_menu.compare up 373 158
+     tk::MbMotion .v_menu.compare up 423 189
+     tk::MbMotion .v_menu.compare up 483 227
+     tk::MbMotion .v_menu.compare up 545 265
+     tk::MbMotion .v_menu.compare up 612 307
+     tk::MbMotion .v_menu.compare up 681 346
+     tk::MbMotion .v_menu.compare up 753 383
+     tk::MbMotion .v_menu.compare up 827 418
+     tk::MbMotion .v_menu.compare up 885 445
+     tk::MbMotion .v_menu.compare up 935 467
+     tk::MbMotion .v_menu.compare up 959 479
+     tk::MbMotion .v_menu.compare up 969 484
+     tk::MbMotion .v_menu.compare up 970 484
+     if {$tk::Priv(inMenubutton) ne ""} {
+	tk::MbPost $tk::Priv(inMenubutton) 970 484
+    }
+     tk::MbButtonUp .v_menu.compare
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1.hlist
+     tk::ButtonEnter .icon.mode.frame.arrow
+_tixRecordFlags <1> % 40318 ?? 1 ?? ?? ?? ?? ?? ?? ?? ?? 0 19969562 ?? 10 13 ?? ?? 0 ?? ?? 0x0000f3 00000000 4 .icon.mode.frame.arrow 1596 87; 
+	tixComboBox:ArrowDown [tixGetMegaWidget .icon.mode.frame.arrow TixComboBox]
+    ; _tixDeleteFlags;
+_tixRecordFlags <FocusIn> % 40334 ?? ?? ?? NotifyNonlinearVirtual ?? ?? ?? NotifyNormal ?? ?? ?? ?? ?? ?? ?? ?? ?? 0 ?? ?? ?? ?? 9 .icon.mode ?? ??; 
+	if {"NotifyNonlinearVirtual" eq "NotifyNonlinear" || "NotifyNonlinearVirtual" eq "NotifyNonlinearVirtual"} {
+	    focus [.icon.mode subwidget entry]
+ 	    # CYGNUS: Setting the selection if there is no data
+	    # causes backspace to misbehave.
+	    if {[[set .icon.mode(w:entry)] get] ne ""} {
+  		[set .icon.mode(w:entry)] selection from 0
+  		[set .icon.mode(w:entry)] selection to end
+  	    }
+ 	}
+    ; _tixDeleteFlags;
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 8 31 
+     tk::ButtonDown .icon.mode.frame.arrow
+_tixRecordFlags <ButtonRelease-1> % 40575 ?? 1 ?? ?? ?? ?? ?? ?? ?? ?? 256 19969625 ?? 10 13 ?? ?? 0 ?? ?? 0x0000f3 00000000 5 .icon.mode.frame.arrow 1596 87; 
+	tixComboBox:ArrowUp   [tixGetMegaWidget .icon.mode.frame.arrow TixComboBox]
+    ; _tixDeleteFlags;
+     tk::ButtonUp .icon.mode.frame.arrow
+     tk::ButtonLeave .icon.mode.frame.arrow
+     set tk::Priv(window) .icon.mode.shell
+    if {[.icon.mode.shell cget -type] eq "tearoff"} {
+	if {"NotifyNormal" ne "NotifyUngrab"} {
+	    if {[tk windowingsystem] eq "x11"} {
+		tk_menuSetFocus .icon.mode.shell
+	    }
+	}
+    }
+    tk::MenuMotion .icon.mode.shell 81 3 0
+_tixRecordFlags <1> % 40638 ?? 1 ?? ?? ?? ?? ?? ?? ?? ?? 0 19970156 ?? 24 31 ?? ?? 0 ?? ?? 0x0000f3 00000000 4 .icon.mode.shell.slistbox.listbox 1519 133; 
+	if {[set [tixGetMegaWidget .icon.mode.shell.slistbox.listbox](-state)] eq "disabled"} {
+	    break
+	}
+    ; _tixDeleteFlags;
+set x [guiGetListBoxEntryX .icon.mode.shell.slistbox.listbox 1];set y [guiGetListBoxEntryY .icon.mode.shell.slistbox.listbox 1] 
+     if {[winfo exists .icon.mode.shell.slistbox.listbox]} {
+	tk::ListboxBeginSelect .icon.mode.shell.slistbox.listbox [.icon.mode.shell.slistbox.listbox index  @$x,$y] 1
+    }
+#Gui Step(34)===>(Listbox).icon.mode.shell.slistbox.listbox <Button-1> LEC
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 34:  (Listbox) <Button-1>\
+ LEC} .icon.mode.shell.slistbox.listbox } 
+_tixRecordFlags <1> % 40638 ?? 1 ?? ?? ?? ?? ?? ?? ?? ?? 0 19970156 ?? 24 31 ?? ?? 0 ?? ?? 0x0000f3 00000000 4 .icon.mode.shell.slistbox.listbox 1519 133; 
+	if {[string is true -strict [.icon.mode.shell.slistbox.listbox cget -takefocus]]} {
+	    focus .icon.mode.shell.slistbox.listbox
+	}
+	tixScrolledListBox:Browse [tixGetMegaWidget .icon.mode.shell.slistbox.listbox]
+    ; _tixDeleteFlags;
+_tixRecordFlags <FocusOut> % 40638 ?? ?? ?? NotifyNonlinearVirtual ?? ?? ?? NotifyNormal ?? ?? ?? ?? ?? ?? ?? ?? ?? 0 ?? ?? ?? ?? 10 .icon.mode ?? ??; 
+	if {[string equal NotifyNonlinearVirtual NotifyNonlinear] ||
+	    [string equal NotifyNonlinearVirtual NotifyNonlinearVirtual]} {
+ 	    if {[info exists .icon.mode(cancelTab)]} {
+		unset .icon.mode(cancelTab)
+	    } else {
+		if {[set .icon.mode(-state)] ne "disabled"} {
+		    if {[set .icon.mode(-selection)] ne [set .icon.mode(-value)]} {
+			tixComboBox:Invoke .icon.mode
+		    }
+		}
+	    }
+	}
+    ; _tixDeleteFlags;
+ guiWinConfig .a.pane.f3.command.text.text.promt2 60 19 1 -8 
+ guiWinConfig .a.pane.f3.command.text.text.promt3 60 19 1 11 
+ guiWinConfig .a.pane.f3.command.text.text.promt4 60 19 1 30 
+ guiWinConfig .a.pane.f3.command.text.text.promt5 60 19 1 49 
+focus .icon.mode.shell.slistbox.listbox
+#Gui Step(35)===>(Listbox).icon.mode.shell.slistbox.listbox <ButtonRelease-1> LEC
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 35:  (Listbox) <ButtonRelease-1>\
+ LEC} .icon.mode.shell.slistbox.listbox } 
+_tixRecordFlags <ButtonRelease-1> % 41861 ?? 1 ?? ?? ?? ?? ?? ?? ?? ?? 256 19970218 ?? 24 31 ?? ?? 0 ?? ?? 0x0000f3 00000000 5 .icon.mode.shell.slistbox.listbox 1519 133; 
+	if {[set [tixGetMegaWidget .icon.mode.shell.slistbox.listbox](-state)] eq "disabled"} {
+	    break
+	}
+    ; _tixDeleteFlags;
+#Gui Step(36)===>(Listbox).icon.mode.shell.slistbox.listbox <ButtonRelease-1> LEC
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 36:  (Listbox) <ButtonRelease-1>\
+ LEC} .icon.mode.shell.slistbox.listbox } 
+     tk::CancelRepeat
+    .icon.mode.shell.slistbox.listbox activate @24,31
+#Gui Step(37)===>(Listbox).icon.mode.shell.slistbox.listbox <ButtonRelease-1> LEC
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 37:  (Listbox) <ButtonRelease-1>\
+ LEC} .icon.mode.shell.slistbox.listbox } 
+_tixRecordFlags <ButtonRelease-1> % 41861 ?? 1 ?? ?? ?? ?? ?? ?? ?? ?? 256 19970218 ?? 24 31 ?? ?? 0 ?? ?? 0x0000f3 00000000 5 .icon.mode.shell.slistbox.listbox 1519 133; 
+	tixScrolledListBox:Browse [tixGetMegaWidget .icon.mode.shell.slistbox.listbox]
+    ; _tixDeleteFlags;
+ guiWinConfig .b.frame.lab 140 21 1 1 
+ guiWinConfig .b.met 203 23 1393 4 
+ guiWinConfig .b.frame 1381 23 4 4 
+ guiWinConfig .b.met.canvas 201 21 1 1 
+ guiWinConfig .b.frame.lab 130 21 1 1 
+ guiWinConfig .b.frame.lab 147 21 1 1 
+ guiWinConfig .b.frame.lab 146 21 1 1 
+ guiWinConfig .b.frame.lab 136 21 1 1 
+ guiWinConfig .b.frame.lab 147 21 1 1 
+ guiWinConfig .b.frame.lab 148 21 1 1 
+ guiWinConfig .b.frame.lab 215 21 1 1 
+     tk::MbEnter .v_menu.ltx
+     tk::MbMotion .v_menu.ltx up 208 50
+     tk::MbLeave .v_menu.ltx
+     tk::MbEnter .v_menu.tool
+     tk::MbMotion .v_menu.tool up 199 60
+     tk::MbLeave .v_menu.tool
+         if { [ .icon.gate cget -state ] == "normal" } {
+            .icon.gate configure -relief groove
+        }
+    
+     tk::ButtonEnter .icon.gate
+ .icon.gate configure -relief flat 
+     tk::ButtonLeave .icon.gate
+         if { [ .icon.hierCmp cget -state ] == "normal" } {
+            .icon.hierCmp configure -relief groove
+        }
+    
+     tk::ButtonEnter .icon.hierCmp
+ guiWinConfig .a.pane.f3.command.text.text.promt2 60 19 1 -12 
+ guiWinConfig .a.pane.f3.command.text.text.promt6 44 19 1 64 
+ guiWinConfig .a.pane.f3.command.text.text.promt3 60 19 1 7 
+ guiWinConfig .a.pane.f3.command.text.text.promt4 60 19 1 26 
+ guiWinConfig .a.pane.f3.command.text.text.promt5 60 19 1 45 
+ guiWinConfig .a.pane.f3.command.text.text.promt7 44 19 45 64 
+ .icon.hierCmp configure -relief flat 
+     tk::ButtonLeave .icon.hierCmp
+         if { [ .icon.rrcmgr cget -state ] == "normal" } {
+            .icon.rrcmgr configure -relief groove
+        }
+    
+     tk::ButtonEnter .icon.rrcmgr
+ .icon.rrcmgr configure -relief flat 
+     tk::ButtonLeave .icon.rrcmgr
+     tk::MbEnter .v_menu.compare
+     tk::MbMotion .v_menu.compare up 89 59
+     tk::MbMotion .v_menu.compare up 90 58
+     tk::MbMotion .v_menu.compare up 91 56
+     tk::MbMotion .v_menu.compare up 92 55
+     tk::MbMotion .v_menu.compare up 93 53
+     tk::MbMotion .v_menu.compare up 94 51
+     tk::MbMotion .v_menu.compare up 95 51
+     tk::MbMotion .v_menu.compare up 96 49
+     tk::MbMotion .v_menu.compare up 97 49
+     tk::MbMotion .v_menu.compare up 98 49
+     if {$tk::Priv(inMenubutton) ne ""} {
+	tk::MbPost $tk::Priv(inMenubutton) 98 49
+    }
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 8 31 
+     tk::MbMotion .v_menu.compare down 98 49
+     tk::MbButtonUp .v_menu.compare
+     tk::MbMotion .v_menu.compare up 98 49
+     tk::MbMotion .v_menu.compare up 99 50
+     tk::MbMotion .v_menu.compare up 105 56
+     tk::MbMotion .v_menu.compare up 106 57
+     tk::MbMotion .v_menu.compare up 109 60
+     tk::MbLeave .v_menu.compare
+     set tk::Priv(window) .v_menu.compare.menu
+    if {[.v_menu.compare.menu cget -type] eq "tearoff"} {
+	if {"NotifyNormal" ne "NotifyUngrab"} {
+	    if {[tk windowingsystem] eq "x11"} {
+		tk_menuSetFocus .v_menu.compare.menu
+	    }
+	}
+    }
+    tk::MenuMotion .v_menu.compare.menu 55 2 0
+#Gui Step(40)===>(Menu).v_menu.compare.menu <Button> {(menu-item) "Compare"}
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 40:  (Menu) <Button>\
+ (menu-item) "Compare"} .v_menu.compare.menu } 
+set x [guiGetMenuX .v_menu.compare.menu 0];set y [guiGetMenuY .v_menu.compare.menu 0 ] 
+     tk::MenuMotion .v_menu.compare.menu $x $y 0
+     tk::MenuButtonDown .v_menu.compare.menu
+    tk::MenuInvoke .v_menu.compare.menu 1
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig .compare 546 441 527 172 
+ guiWinConfig . 1600 829 8 31 
+     tk::TraverseWithinMenu .v_menu.compare.menu {}
+ .compare.bt.ok instate !disabled {.compare.bt.ok state active} 
+ .compare.bt.ok state !active 
+ .compare.bt.ok instate !disabled {.compare.bt.ok state active} 
+ .compare.bt.ok instate !disabled { ttk::clickToFocus .compare.bt.ok; .compare.bt.ok state pressed } 
+ .compare.bt.ok instate pressed { .compare.bt.ok state !pressed; .compare.bt.ok instate !disabled { .compare.bt.ok invoke } } 
+ guiWinConfig .a.pane.f3.command.text.text.promt3 60 19 1 -8 
+ guiWinConfig .a.pane.f3.command.text.text.promt4 60 19 1 11 
+ guiWinConfig .a.pane.f3.command.text.text.promt5 60 19 1 30 
+ guiWinConfig .a.pane.f3.command.text.text.promt6 44 19 1 49 
+ guiWinConfig .a.pane.f3.command.text.text.promt7 44 19 45 49 
+ guiWinConfig .a.pane.f3.command.text.text.promt4 60 19 1 -8 
+ guiWinConfig .a.pane.f3.command.text.text.promt5 60 19 1 11 
+ guiWinConfig .a.pane.f3.command.text.text.promt6 44 19 1 30 
+ guiWinConfig .a.pane.f3.command.text.text.promt7 44 19 45 30 
+ guiWinConfig .a.pane.f3.command.text.text.promt8 44 19 1 49 
+ guiWinConfig .b.frame.lab 91 21 1 1 
+ guiWinConfig .b.frame.lab 325 21 1 1 
+ guiWinConfig .b.frame.lab 333 21 1 1 
+ guiWinConfig .b.frame.lab 341 21 1 1 
+ guiWinConfig .b.frame.lab 104 21 1 1 
+tixBalloon:ClientDestroy .icon.b .compare.bkd.add.parallel.btn
+ guiWinConfig .a.pane.f3.command.text.text.promt4 60 19 1 -12 
+ guiWinConfig .a.pane.f3.command.text.text.promt6 44 19 1 26 
+ guiWinConfig .a.pane.f3.command.text.text.promt7 44 19 45 26 
+ guiWinConfig .a.pane.f3.command.text.text.promt9 44 19 1 64 
+_tixRecordFlags <FocusIn> % 60209 ?? ?? ?? NotifyVirtual ?? ?? ?? NotifyNormal ?? ?? ?? ?? ?? ?? ?? ?? ?? 0 ?? ?? ?? ?? 9 .icon.mode ?? ??; 
+	if {"NotifyVirtual" eq "NotifyNonlinear" || "NotifyVirtual" eq "NotifyNonlinearVirtual"} {
+	    focus [.icon.mode subwidget entry]
+ 	    # CYGNUS: Setting the selection if there is no data
+	    # causes backspace to misbehave.
+	    if {[[set .icon.mode(w:entry)] get] ne ""} {
+  		[set .icon.mode(w:entry)] selection from 0
+  		[set .icon.mode(w:entry)] selection to end
+  	    }
+ 	}
+    ; _tixDeleteFlags;
+     tk::CancelRepeat
+    tk::EntryInsert .icon.mode.frame.entry {}
+_tixRecordFlags <KeyPress> % 59669 ?? ?? ?? ?? ?? ?? 77 ?? ?? ?? 0 19975968 ?? -863 525 {} ?? 0 ?? 0 0x0000f3 00000000 2 .icon.mode.frame.entry 635 599; 
+	tixComboBox:EntKeyPress [tixGetMegaWidget .icon.mode.frame.entry TixComboBox]
+    ; _tixDeleteFlags;
+ guiWinConfig .a.pane.f3.command.text.text.promt5 60 19 1 7 
+ guiWinConfig .a.pane.f3.command.text.text.promt8 44 19 1 45 
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1.hlist
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.golden.fm.tree.f1.hlist
+         if { [ .icon.refresh cget -state ] == "normal" } {
+            .icon.refresh configure -relief groove
+        }
+    
+     tk::ButtonEnter .icon.refresh
+ .icon.refresh configure -relief flat 
+     tk::ButtonLeave .icon.refresh
+         if { [ .icon.diag cget -state ] == "normal" } {
+            .icon.diag configure -relief groove
+        }
+    
+     tk::ButtonEnter .icon.diag
+ .icon.diag configure -relief flat 
+     tk::ButtonLeave .icon.diag
+         if { [ .icon.comp cget -state ] == "normal" } {
+            .icon.comp configure -relief groove
+        }
+    
+     tk::ButtonEnter .icon.comp
+ .icon.comp configure -relief flat 
+     tk::ButtonLeave .icon.comp
+     tk::MbEnter .v_menu.ltx
+     tk::MbMotion .v_menu.ltx up 225 60
+     tk::MbMotion .v_menu.ltx up 220 57
+     tk::MbMotion .v_menu.ltx up 214 53
+     tk::MbMotion .v_menu.ltx up 209 50
+     tk::MbMotion .v_menu.ltx up 205 49
+     tk::MbLeave .v_menu.ltx
+     tk::MbEnter .v_menu.tool
+     tk::MbMotion .v_menu.tool up 202 48
+     tk::MbMotion .v_menu.tool up 202 47
+     tk::MbMotion .v_menu.tool up 201 47
+     if {$tk::Priv(inMenubutton) ne ""} {
+	tk::MbPost $tk::Priv(inMenubutton) 201 47
+    }
+_tixRecordFlags <FocusOut> % 60533 ?? ?? ?? NotifyNonlinearVirtual ?? ?? ?? NotifyNormal ?? ?? ?? ?? ?? ?? ?? ?? ?? 0 ?? ?? ?? ?? 10 .icon.mode ?? ??; 
+	if {[string equal NotifyNonlinearVirtual NotifyNonlinear] ||
+	    [string equal NotifyNonlinearVirtual NotifyNonlinearVirtual]} {
+ 	    if {[info exists .icon.mode(cancelTab)]} {
+		unset .icon.mode(cancelTab)
+	    } else {
+		if {[set .icon.mode(-state)] ne "disabled"} {
+		    if {[set .icon.mode(-selection)] ne [set .icon.mode(-value)]} {
+			tixComboBox:Invoke .icon.mode
+		    }
+		}
+	    }
+	}
+    ; _tixDeleteFlags;
+     tk::MbMotion .v_menu.tool down 201 47
+     tk::MbButtonUp .v_menu.tool
+     tk::MbMotion .v_menu.tool up 201 47
+     tk::MbMotion .v_menu.tool up 201 50
+     tk::MbLeave .v_menu.tool
+     set tk::Priv(window) .v_menu.tool.menu
+    if {[.v_menu.tool.menu cget -type] eq "tearoff"} {
+	if {"NotifyNormal" ne "NotifyUngrab"} {
+	    if {[tk windowingsystem] eq "x11"} {
+		tk_menuSetFocus .v_menu.tool.menu
+	    }
+	}
+    }
+    tk::MenuMotion .v_menu.tool.menu 60 0 0
+#Gui Step(45)===>(Menu).v_menu.tool.menu <Button> {(menu-item) "Mapping Manager"}
+global guiReplayPause
+if {[info exists guiReplayPause] && $guiReplayPause == 1} { guiReplayBreakMsg {Step 45:  (Menu) <Button>\
+ (menu-item) "Mapping Manager"} .v_menu.tool.menu } 
+set x [guiGetMenuX .v_menu.tool.menu 2];set y [guiGetMenuY .v_menu.tool.menu 2 ] 
+     tk::MenuMotion .v_menu.tool.menu $x $y 0
+     tk::MenuButtonDown .v_menu.tool.menu
+    tk::MenuInvoke .v_menu.tool.menu 1
+_tixRecordFlags <FocusIn> % 60709 ?? ?? ?? NotifyNonlinearVirtual ?? ?? ?? NotifyNormal ?? ?? ?? ?? ?? ?? ?? ?? ?? 0 ?? ?? ?? ?? 9 .icon.mode ?? ??; 
+	if {"NotifyNonlinearVirtual" eq "NotifyNonlinear" || "NotifyNonlinearVirtual" eq "NotifyNonlinearVirtual"} {
+	    focus [.icon.mode subwidget entry]
+ 	    # CYGNUS: Setting the selection if there is no data
+	    # causes backspace to misbehave.
+	    if {[[set .icon.mode(w:entry)] get] ne ""} {
+  		[set .icon.mode(w:entry)] selection from 0
+  		[set .icon.mode(w:entry)] selection to end
+  	    }
+ 	}
+    ; _tixDeleteFlags;
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig .keymgr 900 800 0 0 
+ guiWinConfig .keymgr 900 800 60 83 
+ guiWinConfig .keymgr 835 655 0 0 
+ guiWinConfig .keymgr 900 800 0 0 
+ guiWinConfig .keymgr 900 800 0 0 
+ guiWinConfig .keymgr 900 800 60 83 
+     tk::CancelRepeat
+    tk::EntryInsert .icon.mode.frame.entry {}
+_tixRecordFlags <KeyPress> % 63877 ?? ?? ?? ?? ?? ?? 77 ?? ?? ?? 0 19980625 ?? -1145 109 {} ?? 0 ?? 0 0x0000f3 00000000 2 .icon.mode.frame.entry 353 183; 
+	tixComboBox:EntKeyPress [tixGetMegaWidget .icon.mode.frame.entry TixComboBox]
+    ; _tixDeleteFlags;
+callback Gui_hlist_leave .keymgr.pane.ump.golden.list.f1.hlist
+callback Gui_hlist_leave .keymgr.pane.ump.golden.list.f1.hlist
+callback Gui_hlist_leave .keymgr.pane.ump.revised.list.f1.hlist
+         if { [ .keymgr.pane.map.title.dall cget -state ] == "normal" } {
+            .keymgr.pane.map.title.dall configure -relief groove
+        }
+    
+     tk::ButtonEnter .keymgr.pane.map.title.dall
+ .keymgr.pane.map.title.dall configure -relief flat 
+     tk::ButtonLeave .keymgr.pane.map.title.dall
+callback Gui_hlist_leave .keymgr.pane.map.revised.list.f1.hlist
+_tixRecordFlags <FocusOut> % 68993 ?? ?? ?? NotifyVirtual ?? ?? ?? NotifyNormal ?? ?? ?? ?? ?? ?? ?? ?? ?? 0 ?? ?? ?? ?? 10 .icon.mode ?? ??; 
+	if {[string equal NotifyVirtual NotifyNonlinear] ||
+	    [string equal NotifyVirtual NotifyNonlinearVirtual]} {
+ 	    if {[info exists .icon.mode(cancelTab)]} {
+		unset .icon.mode(cancelTab)
+	    } else {
+		if {[set .icon.mode(-state)] ne "disabled"} {
+		    if {[set .icon.mode(-selection)] ne [set .icon.mode(-value)]} {
+			tixComboBox:Invoke .icon.mode
+		    }
+		}
+	    }
+	}
+    ; _tixDeleteFlags;
+callback Gui_hlist_leave .a.pane.f1.middle.nb.nbframe.hier.revised.fm.tree.f1.hlist
+callback Gui_hlist_leave .keymgr.pane.map.revised.list.f1.hlist
+         if { [ .keymgr.pane.map.title.gateclass cget -state ] == "normal" } {
+            .keymgr.pane.map.title.gateclass configure -relief groove
+        }
+    
+     tk::MbEnter .keymgr.pane.map.title.gateclass
+     tk::MbMotion .keymgr.pane.map.title.gateclass up 815 345
+ .keymgr.pane.map.title.gateclass configure -relief flat 
+     tk::MbLeave .keymgr.pane.map.title.gateclass
+     if {$tk_strictMotif} {
+	set tk::Priv(activeBg) [.keymgr.pane.ump.revised.list.hsb cget -activebackground]
+	.keymgr.pane.ump.revised.list.hsb configure -activebackground [.keymgr.pane.ump.revised.list.hsb cget -background]
+    }
+    .keymgr.pane.ump.revised.list.hsb activate [.keymgr.pane.ump.revised.list.hsb identify 231 3]
+     if {$tk_strictMotif && [info exists tk::Priv(activeBg)]} {
+	.keymgr.pane.ump.revised.list.hsb configure -activebackground $tk::Priv(activeBg)
+    }
+    .keymgr.pane.ump.revised.list.hsb activate {}
+callback Gui_hlist_leave .keymgr.pane.ump.revised.list.f1.hlist
+callback Gui_hlist_leave .keymgr.pane.ump.golden.list.f1.hlist
+callback Gui_hlist_leave .keymgr.pane.ump.revised.list.f1.hlist
+     if {$tk_strictMotif} {
+	set tk::Priv(activeBg) [.keymgr.pane.ump.golden.vbar cget -activebackground]
+	.keymgr.pane.ump.golden.vbar configure -activebackground [.keymgr.pane.ump.golden.vbar cget -background]
+    }
+    .keymgr.pane.ump.golden.vbar activate [.keymgr.pane.ump.golden.vbar identify 12 97]
+     if {$tk_strictMotif && [info exists tk::Priv(activeBg)]} {
+	.keymgr.pane.ump.golden.vbar configure -activebackground $tk::Priv(activeBg)
+    }
+    .keymgr.pane.ump.golden.vbar activate {}
+callback Gui_hlist_leave .keymgr.pane.ump.golden.list.f1.hlist
+     if {$tk_strictMotif} {
+	set tk::Priv(activeBg) [.keymgr.pane.ump.golden.list.hsb cget -activebackground]
+	.keymgr.pane.ump.golden.list.hsb configure -activebackground [.keymgr.pane.ump.golden.list.hsb cget -background]
+    }
+    .keymgr.pane.ump.golden.list.hsb activate [.keymgr.pane.ump.golden.list.hsb identify 422 0]
+     if {$tk_strictMotif && [info exists tk::Priv(activeBg)]} {
+	.keymgr.pane.ump.golden.list.hsb configure -activebackground $tk::Priv(activeBg)
+    }
+    .keymgr.pane.ump.golden.list.hsb activate {}
+callback Gui_hlist_leave .keymgr.pane.map.golden.list.f1.hlist
+callback Gui_hlist_leave .keymgr.pane.map.revised.list.f1.hlist
+     if {$tk_strictMotif} {
+	set tk::Priv(activeBg) [.keymgr.pane.map.revised.list.hsb cget -activebackground]
+	.keymgr.pane.map.revised.list.hsb configure -activebackground [.keymgr.pane.map.revised.list.hsb cget -background]
+    }
+    .keymgr.pane.map.revised.list.hsb activate [.keymgr.pane.map.revised.list.hsb identify 101 2]
+     if {$tk_strictMotif && [info exists tk::Priv(activeBg)]} {
+	.keymgr.pane.map.revised.list.hsb configure -activebackground $tk::Priv(activeBg)
+    }
+    .keymgr.pane.map.revised.list.hsb activate {}
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll -1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+callback Gui_hlist_leave .keymgr.pane.com.revised.list.f1.hlist
+         if { [ .keymgr.pane.com.title.repo cget -state ] == "normal" } {
+            .keymgr.pane.com.title.repo configure -relief groove
+        }
+    
+     tk::ButtonEnter .keymgr.pane.com.title.repo
+ .keymgr.pane.com.title.repo configure -relief flat 
+     tk::ButtonLeave .keymgr.pane.com.title.repo
+         if { [ .keymgr.pane.com.title.sort cget -state ] == "normal" } {
+            .keymgr.pane.com.title.sort configure -relief groove
+        }
+    
+     tk::MbEnter .keymgr.pane.com.title.sort
+     tk::MbMotion .keymgr.pane.com.title.sort up 737 540
+ .keymgr.pane.com.title.sort configure -relief flat 
+     tk::MbLeave .keymgr.pane.com.title.sort
+     if {$tk_strictMotif} {
+	set tk::Priv(activeBg) [.keymgr.pane.map.revised.list.hsb cget -activebackground]
+	.keymgr.pane.map.revised.list.hsb configure -activebackground [.keymgr.pane.map.revised.list.hsb cget -background]
+    }
+    .keymgr.pane.map.revised.list.hsb activate [.keymgr.pane.map.revised.list.hsb identify 247 2]
+     if {$tk_strictMotif && [info exists tk::Priv(activeBg)]} {
+	.keymgr.pane.map.revised.list.hsb configure -activebackground $tk::Priv(activeBg)
+    }
+    .keymgr.pane.map.revised.list.hsb activate {}
+callback Gui_hlist_leave .keymgr.pane.map.revised.list.f1.hlist
+         if { [ .keymgr.pane.map.title.gateclass cget -state ] == "normal" } {
+            .keymgr.pane.map.title.gateclass configure -relief groove
+        }
+    
+     tk::MbEnter .keymgr.pane.map.title.gateclass
+     tk::MbMotion .keymgr.pane.map.title.gateclass up 821 341
+     tk::MbMotion .keymgr.pane.map.title.gateclass up 822 335
+ .keymgr.pane.map.title.gateclass configure -relief flat 
+     tk::MbLeave .keymgr.pane.map.title.gateclass
+     if {$tk_strictMotif} {
+	set tk::Priv(activeBg) [.keymgr.pane.ump.revised.list.hsb cget -activebackground]
+	.keymgr.pane.ump.revised.list.hsb configure -activebackground [.keymgr.pane.ump.revised.list.hsb cget -background]
+    }
+    .keymgr.pane.ump.revised.list.hsb activate [.keymgr.pane.ump.revised.list.hsb identify 315 7]
+     if {$tk_strictMotif && [info exists tk::Priv(activeBg)]} {
+	.keymgr.pane.ump.revised.list.hsb configure -activebackground $tk::Priv(activeBg)
+    }
+    .keymgr.pane.ump.revised.list.hsb activate {}
+callback Gui_hlist_leave .keymgr.pane.ump.revised.list.f1.hlist
+         if { [ .keymgr.pane.ump.title.rfind cget -state ] == "normal" } {
+            .keymgr.pane.ump.title.rfind configure -relief groove
+        }
+    
+     tk::ButtonEnter .keymgr.pane.ump.title.rfind
+ .keymgr.pane.ump.title.rfind configure -relief flat 
+     tk::ButtonLeave .keymgr.pane.ump.title.rfind
+ guiWinConfig .keymgr 1600 829 0 23 
+ guiWinConfig .keymgr.bt 1598 36 1 1 
+ guiWinConfig .keymgr.cdnBranding 1598 2 1 37 
+ guiWinConfig .keymgr.pane 1598 789 1 39 
+ guiWinConfig .keymgr.pane.sep2 1598 2 0 409 
+ guiWinConfig .keymgr.pane.sep1 1598 2 0 204 
+ guiWinConfig .keymgr.pane.ump 1598 205 0 0 
+ guiWinConfig .keymgr.pane.map 1598 205 0 205 
+ guiWinConfig .keymgr.pane.com 1598 379 0 410 
+ guiWinConfig .keymgr.pane.ump.title 1598 40 0 0 
+ guiWinConfig .keymgr.pane.ump.golden 799 165 0 40 
+ guiWinConfig .keymgr.pane.ump.revised 799 165 799 40 
+ guiWinConfig .keymgr.pane.map.title 1598 40 0 0 
+ guiWinConfig .keymgr.pane.map.vbar 13 165 1585 40 
+ guiWinConfig .keymgr.pane.map.golden 792 165 0 40 
+ guiWinConfig .keymgr.pane.map.revised 793 165 792 40 
+ guiWinConfig .keymgr.pane.com.title 1598 40 0 0 
+ guiWinConfig .keymgr.pane.com.vbar 13 339 1585 40 
+ guiWinConfig .keymgr.pane.com.golden 792 339 0 40 
+ guiWinConfig .keymgr.pane.com.revised 793 339 792 40 
+ guiWinConfig .keymgr.pane.btn2 9 9 1585 406 
+ guiWinConfig .keymgr.pane.btn1 9 9 1585 201 
+         if { [ .keymgr.pane.ump.title.runmapcls cget -state ] == "normal" } {
+            .keymgr.pane.ump.title.runmapcls configure -relief groove
+        }
+    
+     tk::MbEnter .keymgr.pane.ump.title.runmapcls
+ guiWinConfig .keymgr 1600 829 0 23 
+ guiWinConfig . 1600 829 8 31 
+     tk::MbMotion .keymgr.pane.ump.title.runmapcls up 890 77
+ guiWinConfig .keymgr 1600 829 0 23 
+ guiWinConfig .keymgr 1600 829 0 23 
+ guiWinConfig . 1600 829 8 31 
+ guiWinConfig .keymgr.pane.ump.title.runmapcls 28 28 1568 6 
+ guiWinConfig .keymgr.pane.ump.title.runmapgateclass 28 28 1536 6 
+ guiWinConfig .keymgr.pane.ump.title.rfind 32 32 1500 4 
+ guiWinConfig .keymgr.pane.ump.title.rfilter 32 32 1464 4 
+ guiWinConfig .keymgr.pane.ump.title.repo 32 32 1428 4 
+ guiWinConfig .keymgr.pane.ump.golden.vbar 13 165 786 0 
+ guiWinConfig .keymgr.pane.ump.golden.list 786 165 0 0 
+ guiWinConfig .keymgr.pane.ump.revised.vbar 13 165 786 0 
+ guiWinConfig .keymgr.pane.ump.revised.list 786 165 0 0 
+ guiWinConfig .keymgr.pane.map.title.aall 32 32 1565 4 
+ guiWinConfig .keymgr.pane.map.title.remp 32 32 1531 4 
+ guiWinConfig .keymgr.pane.map.title.dall 32 32 1497 4 
+ guiWinConfig .keymgr.pane.map.title.cls 28 28 1467 6 
+ guiWinConfig .keymgr.pane.map.title.gateclass 28 28 1437 6 
+ guiWinConfig .keymgr.pane.map.title.find 32 32 1403 4 
+ guiWinConfig .keymgr.pane.map.title.filter 32 32 1369 4 
+ guiWinConfig .keymgr.pane.map.title.repo 32 32 1335 4 
+ guiWinConfig .keymgr.pane.map.golden.list 792 165 0 0 
+ guiWinConfig .keymgr.pane.map.revised.list 793 165 0 0 
+ guiWinConfig .keymgr.pane.com.title.comp 32 32 1565 4 
+ guiWinConfig .keymgr.pane.com.title.dall 32 32 1531 4 
+ guiWinConfig .keymgr.pane.com.title.cls 28 28 1501 6 
+ guiWinConfig .keymgr.pane.com.title.gateclass 28 28 1471 6 
+ guiWinConfig .keymgr.pane.com.title.find 32 32 1437 4 
+ guiWinConfig .keymgr.pane.com.title.filter 32 32 1403 4 
+ guiWinConfig .keymgr.pane.com.title.sort 28 28 1373 6 
+ guiWinConfig .keymgr.pane.com.title.repo 32 32 1339 4 
+ guiWinConfig .keymgr.pane.com.golden.list 792 339 0 0 
+ guiWinConfig .keymgr.pane.com.revised.list 793 339 0 0 
+ guiWinConfig .keymgr.pane.ump.golden.list.f1 786 152 0 0 
+ guiWinConfig .keymgr.pane.ump.golden.list.hsb 786 13 0 152 
+ guiWinConfig .keymgr.pane.ump.revised.list.f1 786 152 0 0 
+ guiWinConfig .keymgr.pane.ump.revised.list.hsb 786 13 0 152 
+ guiWinConfig .keymgr.pane.map.golden.list.f1 792 152 0 0 
+ guiWinConfig .keymgr.pane.map.golden.list.hsb 792 13 0 152 
+ guiWinConfig .keymgr.pane.map.revised.list.f1 793 152 0 0 
+ guiWinConfig .keymgr.pane.map.revised.list.hsb 793 13 0 152 
+ guiWinConfig .keymgr.pane.com.golden.list.f1 792 326 0 0 
+ guiWinConfig .keymgr.pane.com.golden.list.hsb 792 13 0 326 
+ guiWinConfig .keymgr.pane.com.revised.list.f1 793 326 0 0 
+ guiWinConfig .keymgr.pane.com.revised.list.hsb 793 13 0 326 
+ .keymgr.pane.ump.title.runmapcls configure -relief flat 
+     tk::MbLeave .keymgr.pane.ump.title.runmapcls
+ guiWinConfig .keymgr 1600 829 8 31 
+ guiWinConfig .keymgr 1600 829 0 23 
+ guiWinConfig .keymgr.pane.ump.golden.list.f1.hlist 784 150 1 1 
+ guiWinConfig .keymgr.pane.ump.revised.list.f1.hlist 784 150 1 1 
+ guiWinConfig .keymgr.pane.map.golden.list.f1.hlist 790 150 1 1 
+ guiWinConfig .keymgr.pane.map.revised.list.f1.hlist 791 150 1 1 
+ guiWinConfig .keymgr.pane.com.golden.list.f1.hlist 790 324 1 1 
+ guiWinConfig .keymgr.pane.com.revised.list.f1.hlist 791 324 1 1 
+callback Gui_hlist_leave .keymgr.pane.ump.revised.list.f1.hlist
+     if {$tk_strictMotif} {
+	set tk::Priv(activeBg) [.keymgr.pane.ump.revised.list.hsb cget -activebackground]
+	.keymgr.pane.ump.revised.list.hsb configure -activebackground [.keymgr.pane.ump.revised.list.hsb cget -background]
+    }
+    .keymgr.pane.ump.revised.list.hsb activate [.keymgr.pane.ump.revised.list.hsb identify 107 10]
+     if {$tk_strictMotif && [info exists tk::Priv(activeBg)]} {
+	.keymgr.pane.ump.revised.list.hsb configure -activebackground $tk::Priv(activeBg)
+    }
+    .keymgr.pane.ump.revised.list.hsb activate {}
+callback Gui_hlist_leave .keymgr.pane.map.revised.list.f1.hlist
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+scrollSet .keymgr.pane.com.revised.list.f1.hlist keyMgrComList scroll 1 pages
+ guiWinConfig .keymgr 1600 829 8 31 
+ guiWinConfig .keymgr 1600 829 0 23 
